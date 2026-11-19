@@ -157,6 +157,8 @@
   .proj-point { font-size:12.5px; line-height:1.65; color:var(--ink-mid); padding-left:16px; position:relative; }
   .proj-point::before { content:'›'; position:absolute; left:0; color:var(--gold); }
   .proj-card-footer { margin-top:auto; padding-top:4px; }
+  .research-links { display:flex; flex-wrap:wrap; gap:12px 24px; }
+  .research-links a { color:var(--ink-mid); font-weight:500; text-underline-offset:4px; }
   .proj-card:last-child:nth-child(odd) { grid-column:1 / -1; }
 
   @media(max-width:900px){
@@ -521,7 +523,7 @@
 <!-- PROJECTS -->
 <section id="projects">
   <div class="sec-label">05 — Projects</div>
-  <h2 class="sec-title">Built &<br><em>validated</em></h2>
+  <h2 class="sec-title">Projects &amp;<br><em>research</em></h2>
   <div class="projects-grid reveal">
 
     <div class="proj-card">
@@ -675,6 +677,52 @@
         <span class="s-tag" style="font-size:11px;padding:5px 13px;">Deployed to personal iPhone · iOS MVP</span>
       </div>
     </div>
+
+    <article class="proj-card" id="cross-field-discovery">
+      <div class="proj-card-header">
+        <div class="proj-card-num">07</div>
+        <div class="proj-card-stack">
+          <span class="s-tag">Knowledge graphs</span>
+          <span class="s-tag">OpenAlex</span>
+        </div>
+      </div>
+      <div>
+        <div class="proj-card-type">Literature discovery · Study proposal</div>
+        <h3 class="proj-card-name">Cross-Field Research Discovery Engine</h3>
+        <p class="proj-card-desc">Could a transport paper suggest a new way to test an economics question? This proposed engine traces connections across papers and shows the sources behind each hypothesis.</p>
+        <div class="proj-points-list" style="margin-top:14px;">
+          <div class="proj-point">The proposed benchmark gives graph search and AI-assisted literature search 40 questions and ten suggestions per question.</div>
+          <div class="proj-point">Using papers available through 2019, it would score how often later research explicitly tested a suggested connection.</div>
+        </div>
+      </div>
+      <div class="proj-card-footer research-links">
+        <a href="https://github.com/rishab2114/cross-engine/blob/claude/sweet-rubin-x904zm/PROPOSAL.md">Read the proposal</a>
+        <a href="https://rishab-projects.rishab2114.chatgpt.site/#project-cross-field-discovery" aria-label="Full project details for Cross-Field Research Discovery Engine">Full project details</a>
+      </div>
+    </article>
+
+    <article class="proj-card" id="graph-fraud-scenarios">
+      <div class="proj-card-header">
+        <div class="proj-card-num">08</div>
+        <div class="proj-card-stack">
+          <span class="s-tag">Python</span>
+          <span class="s-tag">Fraud detection</span>
+        </div>
+      </div>
+      <div>
+        <div class="proj-card-type">Fraud detection · Baseline results</div>
+        <h3 class="proj-card-name">GRAPH — Graph-Forecast Fraud Scenarios</h3>
+        <p class="proj-card-desc">A study of whether historical stress tests can predict which fraud detectors will keep catching illicit transactions as a market changes.</p>
+        <div class="proj-points-list" style="margin-top:14px;">
+          <div class="proj-point">Across a market shutdown in the Elliptic Bitcoin dataset, a recent-data baseline overstated detector recall by 24 percentage points on average.</div>
+          <div class="proj-point">A separate nine-setting MITRE ATT&amp;CK study found that technique frequency was a strong forecasting baseline. The main graph-based fraud stress test is pending.</div>
+        </div>
+      </div>
+      <div class="proj-card-footer research-links">
+        <a href="https://github.com/rishab2114/GRAPH/blob/main/docs/paper/draft.md">Read the working paper</a>
+        <a href="https://rishab-projects.rishab2114.chatgpt.site/#project-graph-fraud-scenarios" aria-label="Full project details for GRAPH — Graph-Forecast Fraud Scenarios">Full project details</a>
+      </div>
+    </article>
 
   </div>
 </section>
